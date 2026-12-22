@@ -1,0 +1,67 @@
+@font-face {
+  font-family: "Manrope";
+  src: url("./fonts/Manrope.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./fonts/JetBrainsMono.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+.tkeep-interface {
+  font-family: Manrope, system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+}
+
+.tkeep-interface button,
+.tkeep-interface label {
+  font-weight: 600;
+}
+
+.tkeep-interface h1,
+.tkeep-interface h2,
+.tkeep-interface h3,
+.tkeep-wordmark {
+  font-weight: 800;
+}
+
+.tkeep-interface h1,
+.tkeep-interface h2,
+.tkeep-interface h3 {
+  font-size: 20px;
+}
+
+.tkeep-interface h1 {
+  font-size: 28px;
+}
+
+.tkeep-interface small,
+.tkeep-secondary {
+  font-size: 13px;
+}
+
+.tkeep-wordmark {
+  letter-spacing: -1px;
+}
+
+.tkeep-mono,
+.tkeep-interface input[type="password"],
+.tkeep-interface input[data-mono="true"] {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "calt" 0;
+}
+
+.tkeep-otp {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 30px;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "calt" 0;
+}

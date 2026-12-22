@@ -1,0 +1,67 @@
+{
+  "name": "tkeep",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.renderer.json && tsc -p tsconfig.json && vite build",
+    "build:main": "tsc -p tsconfig.json",
+    "build:renderer": "vite build",
+    "electron": "electron .",
+    "dev": "npm run build && npm run electron",
+    "package": "npm run build && electron-builder --win",
+    "test": "vitest run --root . src/core/tests",
+    "test:watch": "vitest --root . src/core/tests"
+  },
+  "dependencies": {
+    "argon2": "^0.44.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "framer-motion": "^12.23.26",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.7.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "build": {
+    "appId": "com.tkeep.vault",
+    "productName": "TKeep",
+    "icon": "assets/tkeep-logo.ico",
+    "files": [
+      "assets/**/*",
+      "dist/**/*",
+      "dist-renderer/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "assets/tkeep-logo.ico"
+    },
+    "linux": {
+      "icon": "assets/tkeep-logo-512.png"
+    }
+  },
+  "overrides": {
+    "minimatch": "11.0.21",
+    "plist": "6.0.1",
+    "semver": "7.8.6",
+    "tar": "8.1.12"
+  },
+  "allowScripts": {
+    "electron@45.8.2": true
+  }
+}
