@@ -71,3 +71,7 @@ command palette, encrypted import/export, and master-password change.
   but Chromium exited with a native status before the window appeared.
 - Windows packaging was attempted; it reached native `argon2` rebuilding but
   the environment has no Visual Studio C++ toolchain.
+
+## License
+
+TKeep is licensed under the [MIT License](./LICENSE).
